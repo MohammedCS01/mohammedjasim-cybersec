@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محمد جاسم محمد | الأمن السيبراني — جامعة البصرة</title>
+  <meta name="description" content="الموقع الشخصي لمحمد جاسم محمد، طالب قسم الأمن السيبراني في كلية علوم الحاسوب وتكنولوجيا المعلومات بجامعة البصرة. مشاريع، مهارات، ومسيرة أكاديمية.">
+  <meta name="author" content="محمد جاسم محمد">
+  <meta name="theme-color" content="#0B3554">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_IQ">
+  <meta property="og:title" content="محمد جاسم محمد | الأمن السيبراني — جامعة البصرة">
+  <meta property="og:description" content="طالب أمن سيبراني في جامعة البصرة. مشاريع، مهارات، ومسيرة أكاديمية في حماية الأنظمة والشبكات.">
+  <meta property="og:image" content="assets/images/cit-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="assets/fonts/plex.css">
+  <link rel="stylesheet" href="assets/fonts/reem-kufi.css">
+  <link rel="stylesheet" href="assets/fonts/amiri.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('mjm-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "محمد جاسم محمد",
+    "jobTitle": "طالب أمن سيبراني",
+    "description": "طالب قسم الأمن السيبراني في كلية علوم الحاسوب وتكنولوجيا المعلومات بجامعة البصرة.",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "جامعة البصرة",
+      "url": "https://www.uobasrah.edu.iq/"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "البصرة",
+      "addressCountry": "IQ"
+    },
+    "knowsAbout": [
+      "الأمن السيبراني",
+      "أمن الشبكات",
+      "التشفير",
+      "اختبار الاختراق الأخلاقي",
+      "حماية البيانات"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ ICON SPRITE ============ -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3c3 2 6 2.5 8 2.5 0 7-2.5 12-8 15-5.5-3-8-8-8-15C6 5.5 9 5 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="2" y="16" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="16" y="16" width="6" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4m0 0H5v4m7-4h7v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m7 9 3 3-3 3M13 15h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15 5.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 7H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h2v2a3 3 0 0 1-3 3M20 7h-4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h2v2a3 3 0 0 1-3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3c.6 4.8 2.2 6.4 7 7-4.8.6-6.4 2.2-7 7-.6-4.8-2.2-6.4-7-7 4.8-.6 6.4-2.2 7-7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M19 16c.25 2 .95 2.7 3 3-2.05.3-2.75 1-3 3-.25-2-.95-2.7-3-3 2.05-.3 2.75-1 3-3Z" fill="currentColor"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-bug" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="13" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7V5a3 3 0 0 1 6 0v2M3 11h4m10 0h4M4 17h3m10 0h3M5 6l3 2m11-2-3 2M5 21l3-2m11 2-3-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m11 11 9 9m-3 0 2-2m-5-1 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.4 4 5.6 4 9s-1.5 6.6-4 9c-2.5-2.4-4-5.6-4-9s1.5-6.6 4-9Z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v5h5M9 13h6M9 17h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3v4m8-4v4M3 10h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4M18 9h4m-4 6h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.5 14-1.5 7 5-2.5 5 2.5-1.5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m21 3-9.5 9.5M21 3l-6 18-4.5-8.5L2 8l19-5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6.5 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9Z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 2H22l-6.77 7.74L23.2 22h-6.23l-4.88-6.38L6.5 22H3.36l7.24-8.28L1.2 2h6.39l4.41 5.83L18.9 2Zm-1.1 18.2h1.73L7.02 3.7H5.17L17.8 20.2Z"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.6 20c-.25 1.1-.9 1.37-1.82.85l-5.03-3.7-2.43 2.34c-.27.27-.5.5-1.02.5l.36-5.13L17.9 6.6c.4-.36-.09-.56-.62-.2L5.9 13.13.9 11.56c-1.09-.34-1.1-1.09.23-1.61L20.4 2.7c.9-.34 1.7.2 1.5 1.6Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="محمد جاسم محمد — الرئيسية">
+        <img class="brand-logo" src="assets/images/university-logo-disc.png" alt="شعار جامعة البصرة" width="46" height="46">
+        <span class="brand-text">
+          <strong>محمد جاسم محمد</strong>
+          <small>أمن سيبراني · جامعة البصرة</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+        <a href="#home" class="nav-link is-active">الرئيسية</a>
+        <a href="#about" class="nav-link">عني</a>
+        <a href="#education" class="nav-link">التعليم</a>
+        <a href="#skills" class="nav-link">المهارات</a>
+        <a href="#projects" class="nav-link">المشاريع</a>
+        <a href="#journey" class="nav-link">المسيرة</a>
+        <a href="#gallery" class="nav-link">المعرض</a>
+        <a href="#contact" class="nav-link nav-link-contact">تواصل</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="تبديل الوضع الليلي" title="تبديل الوضع الليلي">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <a class="btn btn-outline btn-sm header-cv" href="cv.html">
+          <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
+          السيرة الذاتية
+        </a>
+        <a class="btn btn-primary btn-sm header-cta" href="#contact">تواصل معي</a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="فتح القائمة" aria-controls="site-nav" aria-expanded="false">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hero-glow glow-gold"></span>
+        <span class="hero-glow glow-navy"></span>
+        <span class="hero-pattern"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <img src="assets/images/university-logo-disc.png" alt="" width="24" height="24">
+            <span>جامعة البصرة</span>
+            <span class="eyebrow-sep" aria-hidden="true"></span>
+            <span>قسم الأمن السيبراني</span>
+          </p>
+
+          <h1 class="reveal" data-delay="1">محمد <span class="text-gold">جاسم</span> محمد</h1>
+
+          <p class="hero-role reveal" data-delay="2">
+            طالب أمن سيبراني
+            <span class="role-dot" aria-hidden="true"></span>
+            مهتم بالدفاع الرقمي
+          </p>
+
+          <p class="hero-desc reveal" data-delay="3">
+            أدرس الأمن السيبراني في جامعة البصرة، وأؤمن أن حماية الإنسان تبدأ بفهم التقنية.
+            أتعلّم عبر المختبرات العملية، وأحوّل كل مفهوم إلى تطبيق ملموس.
+          </p>
+
+          <div class="hero-actions reveal" data-delay="4">
+            <a class="btn btn-primary" href="#projects">
+              استكشف مشاريعي
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+            </a>
+            <a class="btn btn-outline" href="cv.html">
+              <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
+              السيرة الذاتية
+            </a>
+          </div>
+
+          <ul class="hero-tags reveal" data-delay="5" aria-label="مجالات الاهتمام">
+            <li>أمن الشبكات</li>
+            <li>التشفير</li>
+            <li>اختبار الاختراق الأخلاقي</li>
+            <li>حماية البيانات</li>
+          </ul>
+
+          <dl class="hero-meta reveal" data-delay="6">
+            <div>
+              <dt>الموقع</dt>
+              <dd>البصرة، العراق</dd>
+            </div>
+            <div>
+              <dt>المرحلة</dt>
+              <dd>الدراسة الجامعية</dd>
+            </div>
+            <div>
+              <dt>التخصص</dt>
+              <dd>الأمن السيبراني</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="2">
+          <span class="visual-ring ring-outer" aria-hidden="true"></span>
+          <span class="visual-ring ring-inner" aria-hidden="true"></span>
+          <span class="visual-star star-one" aria-hidden="true">✦</span>
+          <span class="visual-star star-two" aria-hidden="true">✦</span>
+
+          <figure class="arch">
+            <img src="assets/images/cit-hero.jpg" alt="بوابات جامعة البصرة" width="1917" height="891" fetchpriority="high">
+            <div class="arch-shade" aria-hidden="true"></div>
+            <figcaption class="arch-inner">
+              <span class="arch-kicker">University of Basrah</span>
+              <div class="arch-center">
+                <span class="monogram" aria-hidden="true">م</span>
+                <h2>محمد جاسم محمد</h2>
+                <p>الأمن السيبراني · البصرة</p>
+              </div>
+              <span class="arch-year">2026</span>
+            </figcaption>
+          </figure>
+
+          <div class="float-card float-logo">
+            <img src="assets/images/university-logo-disc.png" alt="" width="42" height="42">
+            <div>
+              <strong>جامعة البصرة</strong>
+              <span>تأسست عام 1964</span>
+            </div>
+          </div>
+
+          <div class="float-card float-college">
+            <img src="assets/images/college-emblem.png" alt="" width="40" height="40">
+            <div>
+              <strong>كلية علوم الحاسوب</strong>
+              <span>وتكنولوجيا المعلومات</span>
+            </div>
+          </div>
+
+          <div class="float-badge" aria-hidden="true">
+            <svg class="icon"><use href="#i-shield"></use></svg>
+            <span>Cybersecurity</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="انتقل إلى قسم عني">
+        <span>مرّر للأسفل</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>أمن الشبكات</span><i>✦</i>
+        <span>التشفير</span><i>✦</i>
+        <span>اختبار الاختراق الأخلاقي</span><i>✦</i>
+        <span>حماية البيانات</span><i>✦</i>
+        <span>الاستجابة للحوادث</span><i>✦</i>
+        <span>أخلاقيات الأمن</span><i>✦</i>
+        <span>أمن الشبكات</span><i>✦</i>
+        <span>التشفير</span><i>✦</i>
+        <span>اختبار الاختراق الأخلاقي</span><i>✦</i>
+        <span>حماية البيانات</span><i>✦</i>
+        <span>الاستجابة للحوادث</span><i>✦</i>
+        <span>أخلاقيات الأمن</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">01 — عني</span>
+          <h2>طالبٌ يؤمن أن الحماية تبدأ بالمعرفة</h2>
+          <p>أجمع بين الدراسة الأكاديمية والتجربة العملية، لأفهم كيف تُبنى الأنظمة الآمنة — وكيف نحميها قبل أن تُستهدف.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <figure class="photo-frame">
+              <img src="assets/images/cit-building.jpg" alt="كلية علوم الحاسوب وتكنولوجيا المعلومات في جامعة البصرة" width="1280" height="851" loading="lazy">
+              <figcaption>
+                <span>كلية علوم الحاسوب وتكنولوجيا المعلومات</span>
+                <small>جامعة البصرة</small>
+              </figcaption>
+            </figure>
+
+            <div class="about-badge">
+              <img src="assets/images/university-logo-disc.png" alt="" width="46" height="46">
+              <span>جامعة البصرة<small>منذ 1964</small></span>
+            </div>
+
+            <div class="about-signature" aria-hidden="true">محمد جاسم</div>
+          </div>
+
+          <div class="about-copy reveal" data-delay="1">
+            <p class="lead">أنا محمد جاسم محمد، طالب في قسم الأمن السيبراني بكلية علوم الحاسوب وتكنولوجيا المعلومات في جامعة البصرة.</p>
+            <p>بدأت رحلتي من فضول بسيط: كيف تعمل الشبكات؟ وكيف يمكن اختراقها؟ وكيف نحميها؟ تحوّل هذا الفضول إلى مسار أكاديمي وعملي، أتعلم فيه عبر المختبرات الافتراضية، وأدرس الثغرات من منظور الدفاع قبل الهجوم.</p>
+            <p>أؤمن أن الأمن السيبراني مسؤولية جماعية، وأن الوعي هو خط الدفاع الأول. لذلك أسعى إلى تبسيط المفاهيم الأمنية ونشرها بلغة عربية واضحة، وبناء أدوات صغيرة تُحدث فرقاً حقيقياً.</p>
+
+            <div class="values-grid">
+              <article class="value">
+                <span class="value-icon"><svg class="icon"><use href="#i-search"></use></svg></span>
+                <h3>الوعي أولاً</h3>
+                <p>أبدأ دائماً من فهم المخاطر قبل البحث عن الحلول.</p>
+              </article>
+              <article class="value">
+                <span class="value-icon"><svg class="icon"><use href="#i-terminal"></use></svg></span>
+                <h3>التعلم بالممارسة</h3>
+                <p>المختبرات والمشاريع هي أفضل طريقة لتثبيت المعرفة.</p>
+              </article>
+              <article class="value">
+                <span class="value-icon"><svg class="icon"><use href="#i-shield"></use></svg></span>
+                <h3>الأخلاقيات</h3>
+                <p>أستخدم المعرفة لحماية الأنظمة، لا لإيذاء الآخرين.</p>
+              </article>
+              <article class="value">
+                <span class="value-icon"><svg class="icon"><use href="#i-sparkle"></use></svg></span>
+                <h3>الاستمرارية</h3>
+                <p>خطوة صغيرة كل يوم أفضل من اندفاع ينتهي سريعاً.</p>
+              </article>
+            </div>
+
+            <a class="link-arrow" href="#contact">
+              لنتواصل
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <blockquote class="quote reveal">
+          <svg class="quote-icon" aria-hidden="true"><use href="#i-quote"></use></svg>
+          <p>قيمة كل امرئ ما يُحسِن</p>
+          <cite>— الإمام علي بن أبي طالب (ع)</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">02 — التعليم</span>
+          <h2>مسار أكاديمي في قلب جامعة البصرة</h2>
+          <p>من قاعات كلية علوم الحاسوب وتكنولوجيا المعلومات إلى المختبرات التطبيقية، أبني أساساً صلباً في أمن الأنظمة والشبكات.</p>
+        </div>
+
+        <div class="edu-grid">
+          <div class="timeline reveal">
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-date">الآن — المرحلة الجامعية</span>
+              <h3>بكالوريوس الأمن السيبراني</h3>
+              <p class="timeline-org">جامعة البصرة · كلية علوم الحاسوب وتكنولوجيا المعلومات</p>
+              <p>دراسة أكاديمية تجمع بين أساسيات الحوسبة، أمن الشبكات، التشفير، وإدارة المخاطر — مع تطبيقات عملية في المختبرات.</p>
+              <div class="chips">
+                <span>أمن الشبكات</span>
+                <span>التشفير</span>
+                <span>إدارة المخاطر</span>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-date">مسار عملي</span>
+              <h3>التعلم بالممارسة</h3>
+              <p class="timeline-org">مختبرات افتراضية ومشاريع تطبيقية</p>
+              <p>أبني بيئات اختبار معزولة، وأجرب أدوات التحليل والفحص، وأوثّق ما أتعلمه في مشاريع قابلة للمشاركة.</p>
+              <div class="chips">
+                <span>Linux</span>
+                <span>Nmap</span>
+                <span>Wireshark</span>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="timeline-date">الخطوة القادمة</span>
+              <h3>الدفاع الرقمي التطبيقي</h3>
+              <p class="timeline-org">محلل أمن · مختبر اختراق أخلاقي</p>
+              <p>أستهدف العمل في مراكز العمليات الأمنية أو فرق اختبار الاختراق الأخلاقي، مع شهادات مهنية معتمدة.</p>
+              <div class="chips">
+                <span>SOC</span>
+                <span>Threat Analysis</span>
+                <span>Pentesting</span>
+              </div>
+            </article>
+          </div>
+
+          <aside class="edu-card reveal" data-delay="1">
+            <div class="college-banner">
+              <img src="assets/images/college-logo.png" alt="شعار كلية علوم الحاسوب وتكنولوجيا المعلومات — جامعة البصرة" width="824" height="160" loading="lazy">
+            </div>
+
+            <h3>جامعة البصرة في أرقام</h3>
+            <div class="stats-grid">
+              <div class="stat">
+                <strong class="count" data-count="1964">1964</strong>
+                <span>سنة التأسيس</span>
+              </div>
+              <div class="stat">
+                <strong class="count" data-count="21">21</strong>
+                <span>كلية</span>
+              </div>
+              <div class="stat">
+                <strong class="count" data-count="58746">58,746</strong>
+                <span>طالب</span>
+              </div>
+              <div class="stat">
+                <strong class="count" data-count="2674">2,674</strong>
+                <span>تدريسي</span>
+              </div>
+            </div>
+            <p class="fine-print">وفق الأرقام المنشورة على الموقع الرسمي لجامعة البصرة.</p>
+
+            <a class="btn btn-outline btn-block" href="https://www.uobasrah.edu.iq/" target="_blank" rel="noopener noreferrer">
+              زيارة موقع الجامعة
+              <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="skills-grid">
+          <div class="skills-intro reveal">
+            <span class="section-num">03 — المهارات</span>
+            <h2>أدواتي في الدفاع الرقمي</h2>
+            <p>مزيج من الأساسيات النظرية والتطبيق العملي، مع تركيز على فهم الأنظمة قبل اختبارها.</p>
+
+            <div class="tool-cloud" aria-label="أدوات وتقنيات">
+              <span>Kali Linux</span>
+              <span>Wireshark</span>
+              <span>Nmap</span>
+              <span>Burp Suite</span>
+              <span>Splunk</span>
+              <span>Python</span>
+              <span>Git</span>
+              <span>Docker</span>
+              <span>VirtualBox</span>
+              <span>OWASP ZAP</span>
+              <span>Linux</span>
+              <span>Windows Server</span>
+            </div>
+
+            <div class="learning-note">
+              <span class="note-icon"><svg class="icon"><use href="#i-sparkle"></use></svg></span>
+              <div>
+                <strong>التعلم المستمر</strong>
+                <p>أخصص وقتاً أسبوعياً للمختبرات والتحديات، وأوثّق كل تجربة جديدة.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-list reveal" data-delay="1">
+            <div class="skill" style="--v:85%">
+              <div class="skill-head"><span>أمن الشبكات</span><span>85%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" style="--v:82%">
+              <div class="skill-head"><span>أنظمة Linux</span><span>82%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" style="--v:78%">
+              <div class="skill-head"><span>Python</span><span>78%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" style="--v:74%">
+              <div class="skill-head"><span>التشفير</span><span>74%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" style="--v:70%">
+              <div class="skill-head"><span>اختبار الاختراق الأخلاقي</span><span>70%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" style="--v:66%">
+              <div class="skill-head"><span>الاستجابة للحوادث</span><span>66%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" style="--v:62%">
+              <div class="skill-head"><span>التحقيق الجنائي الرقمي</span><span>62%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill" style="--v:60%">
+              <div class="skill-head"><span>إدارة المخاطر</span><span>60%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <p class="fine-print">مستويات تقديرية تُحدَّث مع تقدم الدراسة والتجربة العملية.</p>
+          </div>
+        </div>
+
+        <div class="method-grid">
+          <article class="method reveal">
+            <span class="method-num">01</span>
+            <h3>افهم</h3>
+            <p>أبدأ بالمفهوم النظري والمصدر الموثوق.</p>
+          </article>
+          <article class="method reveal" data-delay="1">
+            <span class="method-num">02</span>
+            <h3>طبّق</h3>
+            <p>أبني سيناريو عملياً في بيئة معزولة.</p>
+          </article>
+          <article class="method reveal" data-delay="2">
+            <span class="method-num">03</span>
+            <h3>وثّق</h3>
+            <p>أسجّل الخطوات والنتائج والدروس المستفادة.</p>
+          </article>
+          <article class="method reveal" data-delay="3">
+            <span class="method-num">04</span>
+            <h3>شارك</h3>
+            <p>أحوّل التجربة إلى محتوى أو مشروع يفيد غيري.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">04 — المشاريع</span>
+          <h2>أفكار تتحول إلى أدوات</h2>
+          <p>من التوعية إلى المختبرات، مشاريع تجمع بين الأمن السيبراني والتجربة العربية.</p>
+        </div>
+
+        <article class="project-featured reveal">
+          <div class="project-media">
+            <span class="media-glow" aria-hidden="true"></span>
+            <div class="phone phone-back">
+              <img src="assets/images/app-profile.png" alt="شاشة الملف المحلي في تطبيق التوعية بالأمن السيبراني" width="880" height="2000" loading="lazy">
+            </div>
+            <div class="phone phone-front">
+              <img src="assets/images/app-onboarding.png" alt="شاشة البداية في تطبيق التوعية بالأمن السيبراني" width="880" height="2000" loading="lazy">
+            </div>
+            <span class="project-status status-done">مكتمل</span>
+          </div>
+
+          <div class="project-content">
+            <span class="project-kicker">المشروع الرئيسي</span>
+            <h3>تطبيق التوعية بالأمن السيبراني</h3>
+            <p>تطبيق Flutter عربي/إنجليزي يعمل دون إنترنت، يحوّل مفاهيم الأمن السيبراني إلى دروس قصيرة، تحديات، وسيناريوهات تفاعلية.</p>
+
+            <ul class="feature-list">
+              <li><svg class="icon"><use href="#i-check"></use></svg> 6 دروس تفاعلية مع اختبارات معرفية قصيرة.</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> تحدي من 100 سؤال يغطي 10 مجالات أمنية.</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> 200 مقطع فيديو عربي مضمّن مع نصوص قابلة للقراءة.</li>
+              <li><svg class="icon"><use href="#i-check"></use></svg> تخزين محلي كامل: لا حسابات ولا خادم ولا جمع بيانات.</li>
+            </ul>
+
+            <div class="tags">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Hive</span>
+              <span>Offline-first</span>
+              <span>تعريب</span>
+            </div>
+
+            <button class="btn btn-primary" type="button" data-project="app">
+              تفاصيل المشروع
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+            </button>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-art">
+              <img src="assets/art/project-lab.svg" alt="رسم توضيحي لمختبر شبكات افتراضي" width="800" height="500" loading="lazy">
+              <span class="project-status status-progress">قيد التطوير</span>
+            </div>
+            <div class="project-body">
+              <h3>مختبر الشبكات الافتراضي</h3>
+              <p>بيئة معزولة لبناء الشبكات، تحليل الحزم، وتجربة أدوات الفحص بأمان.</p>
+              <div class="tags">
+                <span>Linux</span><span>Nmap</span><span>Wireshark</span>
+              </div>
+              <button class="link-arrow" type="button" data-project="lab">
+                التفاصيل
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-delay="1">
+            <div class="project-art">
+              <img src="assets/art/project-phishing.svg" alt="رسم توضيحي لمواجهة التصيد الاحتيالي" width="800" height="500" loading="lazy">
+              <span class="project-status status-progress">قيد التطوير</span>
+            </div>
+            <div class="project-body">
+              <h3>فاحص الروابط المشبوهة</h3>
+              <p>أداة توعوية تعرض مؤشرات الخطر في الروابط قبل فتحها، دون إرسال بيانات المستخدم.</p>
+              <div class="tags">
+                <span>Python</span><span>تحليل الروابط</span><span>توعية</span>
+              </div>
+              <button class="link-arrow" type="button" data-project="phishing">
+                التفاصيل
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-delay="2">
+            <div class="project-art">
+              <img src="assets/art/project-password.svg" alt="رسم توضيحي لقوة كلمات المرور والتشفير" width="800" height="500" loading="lazy">
+              <span class="project-status status-progress">قيد التطوير</span>
+            </div>
+            <div class="project-body">
+              <h3>مدقق قوة كلمات المرور</h3>
+              <p>أداة تقيس قوة كلمة المرور محلياً وتقترح بدائل أطول وأكثر أماناً.</p>
+              <div class="tags">
+                <span>JavaScript</span><span>التشفير</span><span>الخصوصية</span>
+              </div>
+              <button class="link-arrow" type="button" data-project="password">
+                التفاصيل
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">05 — المسيرة</span>
+          <h2>خطة تعلّم واضحة، خطوة بخطوة</h2>
+          <p>لا أطارد الشهادات قبل الأساس. هذه مراحل أبنيها بالترتيب، وأحدّثها باستمرار.</p>
+        </div>
+
+        <div class="journey-grid">
+          <div class="roadmap reveal">
+            <article class="roadmap-item is-current">
+              <span class="roadmap-marker" aria-hidden="true">01</span>
+              <div class="roadmap-body">
+                <span class="roadmap-phase">المرحلة الأولى</span>
+                <h3>الأساسيات</h3>
+                <p>فهم TCP/IP، Linux، أساسيات البرمجة، ومبادئ الأمن.</p>
+                <span class="status-pill">قيد التعلم</span>
+              </div>
+            </article>
+
+            <article class="roadmap-item">
+              <span class="roadmap-marker" aria-hidden="true">02</span>
+              <div class="roadmap-body">
+                <span class="roadmap-phase">المرحلة الثانية</span>
+                <h3>التخصص</h3>
+                <p>دراسة البروتوكولات، التشفير، الثغرات الشائعة، وبناء السياسات.</p>
+                <span class="status-pill">قيد التعلم</span>
+              </div>
+            </article>
+
+            <article class="roadmap-item">
+              <span class="roadmap-marker" aria-hidden="true">03</span>
+              <div class="roadmap-body">
+                <span class="roadmap-phase">المرحلة الثالثة</span>
+                <h3>التطبيق</h3>
+                <p>مختبر منزلي، تحديات CTF، ومشاريع صغيرة موثّقة.</p>
+                <span class="status-pill">قيد التطبيق</span>
+              </div>
+            </article>
+
+            <article class="roadmap-item">
+              <span class="roadmap-marker" aria-hidden="true">04</span>
+              <div class="roadmap-body">
+                <span class="roadmap-phase">المرحلة الرابعة</span>
+                <h3>الاحتراف</h3>
+                <p>الاستعداد لشهادات مهنية وتدريب في مركز عمليات أمنية.</p>
+                <span class="status-pill status-next">الخطوة القادمة</span>
+              </div>
+            </article>
+          </div>
+
+          <aside class="resources-card reveal" data-delay="1">
+            <span class="resources-kicker">منابع أتعلم منها</span>
+            <h3>مراجع موثوقة، لا اختصارات</h3>
+            <p>أعتمد على المصادر الرسمية والمجتمعات العملية لبناء معرفة قابلة للتطبيق.</p>
+
+            <ul class="resource-list">
+              <li>
+                <span class="resource-icon"><svg class="icon"><use href="#i-shield"></use></svg></span>
+                <div>
+                  <a href="https://owasp.org/" target="_blank" rel="noopener noreferrer">OWASP <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a>
+                  <span>معايير وأدوات أمن التطبيقات.</span>
+                </div>
+              </li>
+              <li>
+                <span class="resource-icon"><svg class="icon"><use href="#i-network"></use></svg></span>
+                <div>
+                  <a href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer">Cisco Networking Academy <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a>
+                  <span>أساسيات الشبكات والأمن.</span>
+                </div>
+              </li>
+              <li>
+                <span class="resource-icon"><svg class="icon"><use href="#i-terminal"></use></svg></span>
+                <div>
+                  <a href="https://tryhackme.com/" target="_blank" rel="noopener noreferrer">TryHackMe <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a>
+                  <span>مختبرات تفاعلية وتحديات عملية.</span>
+                </div>
+              </li>
+              <li>
+                <span class="resource-icon"><svg class="icon"><use href="#i-globe"></use></svg></span>
+                <div>
+                  <a href="https://portswigger.net/web-security" target="_blank" rel="noopener noreferrer">PortSwigger Academy <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a>
+                  <span>تعلّم أمن الويب بالتطبيق.</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="resources-quote">
+              <svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg>
+              <p>التعلم رحلة، لا سباق.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">06 — المعرض</span>
+          <h2>من الجامعة إلى المدينة</h2>
+          <p>لقطات من المكان الذي أدرس فيه، ومن مدينة البصرة التي أحب.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <button class="gallery-item gallery-wide" type="button" data-full="assets/images/cit-hero.jpg" data-caption="بوابات جامعة البصرة — البصرة، العراق">
+            <img src="assets/images/cit-hero.jpg" alt="بوابات جامعة البصرة" width="1917" height="891" loading="lazy">
+            <span class="gallery-overlay"><span>بوابات جامعة البصرة</span><small>جامعة البصرة</small></span>
+          </button>
+
+          <button class="gallery-item" type="button" data-full="assets/images/cit-building.jpg" data-caption="كلية علوم الحاسوب وتكنولوجيا المعلومات — جامعة البصرة">
+            <img src="assets/images/cit-building.jpg" alt="كلية علوم الحاسوب وتكنولوجيا المعلومات" width="1280" height="851" loading="lazy">
+            <span class="gallery-overlay"><span>كلية علوم الحاسوب</span><small>الحرم الجامعي</small></span>
+          </button>
+
+          <button class="gallery-item" type="button" data-full="assets/images/basra-corniche.jpg" data-caption="كورنيش البصرة ليلاً — البصرة، العراق">
+            <img src="assets/images/basra-corniche.jpg" alt="كورنيش البصرة ليلاً" width="900" height="615" loading="lazy">
+            <span class="gallery-overlay"><span>كورنيش البصرة</span><small>البصرة</small></span>
+          </button>
+
+          <button class="gallery-item gallery-tall" type="button" data-full="assets/images/university-logo-disc.png" data-caption="شعار جامعة البصرة — الهوية الجامعية">
+            <img src="assets/images/university-logo-disc.png" alt="شعار جامعة البصرة" width="512" height="512" loading="lazy">
+            <span class="gallery-overlay"><span>شعار جامعة البصرة</span><small>الهوية الجامعية</small></span>
+          </button>
+
+          <button class="gallery-item" type="button" data-full="assets/images/basra-shatt.jpg" data-caption="شط العرب — البصرة، العراق">
+            <img src="assets/images/basra-shatt.jpg" alt="شط العرب في البصرة" width="1920" height="1440" loading="lazy">
+            <span class="gallery-overlay"><span>شط العرب</span><small>البصرة</small></span>
+          </button>
+
+          <button class="gallery-item" type="button" data-full="assets/images/app-profile.png" data-caption="من داخل تطبيق التوعية بالأمن السيبراني — الملف المحلي">
+            <img src="assets/images/app-profile.png" alt="من داخل تطبيق التوعية بالأمن السيبراني" width="880" height="2000" loading="lazy">
+            <span class="gallery-overlay"><span>من داخل التطبيق</span><small>المشروع</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact-section" id="contact">
+      <div class="contact-pattern" aria-hidden="true"></div>
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="section-num section-num-light">07 — تواصل</span>
+          <h2>لنبنِ شيئاً آمناً معاً</h2>
+          <p>سواء كانت فرصة تدريب، تعاوناً في مشروع، أو مجرد سؤال عن الأمن السيبراني — يسعدني أن أسمع منك.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon"><svg class="icon"><use href="#i-mail"></use></svg></span>
+              <div>
+                <small>البريد الإلكتروني</small>
+                <a href="mailto:contact@mohammedjasim.me" data-email-link>contact@mohammedjasim.me</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy-email aria-label="نسخ البريد الإلكتروني" title="نسخ البريد">
+                <svg class="icon"><use href="#i-copy"></use></svg>
+              </button>
+            </li>
+            <li>
+              <span class="contact-icon"><svg class="icon"><use href="#i-pin"></use></svg></span>
+              <div>
+                <small>الموقع</small>
+                <span>البصرة، العراق</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon"><svg class="icon"><use href="#i-grad"></use></svg></span>
+              <div>
+                <small>الجامعة</small>
+                <a href="https://www.uobasrah.edu.iq/" target="_blank" rel="noopener noreferrer">جامعة البصرة</a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="socials" aria-label="حسابات التواصل">
+            <a href="#" class="social-link" data-social="github" aria-label="GitHub" title="GitHub"><svg class="icon"><use href="#i-github"></use></svg></a>
+            <a href="#" class="social-link" data-social="linkedin" aria-label="LinkedIn" title="LinkedIn"><svg class="icon"><use href="#i-linkedin"></use></svg></a>
+            <a href="#" class="social-link" data-social="x" aria-label="X" title="X"><svg class="icon"><use href="#i-x"></use></svg></a>
+            <a href="#" class="social-link" data-social="telegram" aria-label="Telegram" title="Telegram"><svg class="icon"><use href="#i-telegram"></use></svg></a>
+            <a href="#" class="social-link" data-social="instagram" aria-label="Instagram" title="Instagram"><svg class="icon"><use href="#i-instagram"></use></svg></a>
+          </div>
+
+          <button class="btn btn-light" type="button" id="download-vcard">
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            تحميل بطاقة التواصل
+          </button>
+        </div>
+
+        <form class="contact-form reveal" data-delay="1" id="contact-form" novalidate>
+          <h3>أرسل رسالة</h3>
+          <p class="form-sub">أخبرني عن فكرتك أو فرصتك، وسأعود إليك في أقرب وقت.</p>
+
+          <div class="form-row">
+            <label class="field">
+              <span>الاسم الكامل</span>
+              <input type="text" name="name" id="name" autocomplete="name" placeholder="اكتب اسمك" required>
+            </label>
+            <label class="field">
+              <span>البريد الإلكتروني</span>
+              <input type="email" name="email" id="email" autocomplete="email" placeholder="name@example.com" required>
+            </label>
+          </div>
+
+          <label class="field">
+            <span>الموضوع</span>
+            <input type="text" name="subject" id="subject" placeholder="فرصة تدريب، تعاون، أو سؤال" required>
+          </label>
+
+          <label class="field">
+            <span>رسالتك</span>
+            <textarea name="message" id="message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+          </label>
+
+          <button class="btn btn-primary btn-block" type="submit">
+            إرسال الرسالة
+            <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg>
+          </button>
+
+          <p class="form-note">
+            <svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg>
+            سيُفتح تطبيق البريد لديك لإرسال الرسالة. لا تُحفظ أي بيانات على هذا الموقع.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-pattern" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/university-logo-disc.png" alt="شعار جامعة البصرة" width="58" height="58" loading="lazy">
+        <h3>محمد جاسم محمد</h3>
+        <p>طالب أمن سيبراني في جامعة البصرة، مهتم بحماية الأنظمة وبناء الوعي الرقمي.</p>
+        <div class="socials socials-footer">
+          <a href="#" class="social-link" data-social="github" aria-label="GitHub"><svg class="icon"><use href="#i-github"></use></svg></a>
+          <a href="#" class="social-link" data-social="linkedin" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"></use></svg></a>
+          <a href="#" class="social-link" data-social="x" aria-label="X"><svg class="icon"><use href="#i-x"></use></svg></a>
+          <a href="#" class="social-link" data-social="telegram" aria-label="Telegram"><svg class="icon"><use href="#i-telegram"></use></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <a href="#about">عني</a>
+        <a href="#education">التعليم</a>
+        <a href="#skills">المهارات</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#gallery">المعرض</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>الجامعة</h4>
+        <a href="https://www.uobasrah.edu.iq/" target="_blank" rel="noopener noreferrer">جامعة البصرة</a>
+        <a href="https://www.cit.uobasrah.edu.iq/" target="_blank" rel="noopener noreferrer">كلية علوم الحاسوب</a>
+        <a href="https://www.cit.uobasrah.edu.iq/cyber-overview" target="_blank" rel="noopener noreferrer">قسم الأمن السيبراني</a>
+        <a href="cv.html">السيرة الذاتية</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>تواصل</h4>
+        <a href="mailto:contact@mohammedjasim.me">contact@mohammedjasim.me</a>
+        <span>البصرة، العراق</span>
+        <a href="#contact">نموذج التواصل</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> محمد جاسم محمد. جميع الحقوق محفوظة.</p>
+      <p>جامعة البصرة · كلية علوم الحاسوب وتكنولوجيا المعلومات</p>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <!-- ============ PROJECT DIALOG ============ -->
+  <dialog class="dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="إغلاق">
+      <svg class="icon"><use href="#i-close"></use></svg>
+    </button>
+    <div class="dialog-body">
+      <span class="dialog-kicker" id="project-dialog-kicker"></span>
+      <h3 id="project-dialog-title"></h3>
+      <p class="dialog-desc" id="project-dialog-desc"></p>
+      <ul class="dialog-list" id="project-dialog-list"></ul>
+      <div class="tags" id="project-dialog-tags"></div>
+      <p class="dialog-note" id="project-dialog-note"></p>
+    </div>
+  </dialog>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <dialog class="lightbox" id="lightbox" aria-label="معرض الصور">
+    <button class="lightbox-close" type="button" data-close-lightbox aria-label="إغلاق">
+      <svg class="icon"><use href="#i-close"></use></svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" type="button" id="lightbox-prev" aria-label="الصورة السابقة">
+      <svg class="icon"><use href="#i-chevron-right"></use></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" id="lightbox-next" aria-label="الصورة التالية">
+      <svg class="icon"><use href="#i-chevron-left"></use></svg>
+    </button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

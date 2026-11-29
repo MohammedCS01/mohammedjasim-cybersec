@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>السيرة الذاتية | محمد جاسم محمد</title>
+  <meta name="description" content="السيرة الذاتية لمحمد جاسم محمد — طالب أمن سيبراني في جامعة البصرة.">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="assets/fonts/plex.css">
+  <link rel="stylesheet" href="assets/fonts/reem-kufi.css">
+  <link rel="stylesheet" href="assets/fonts/amiri.css">
+  <style>
+    :root {
+      --ink: #0c2436;
+      --body: #33495a;
+      --muted: #687888;
+      --navy: #0b3554;
+      --navy-deep: #071f33;
+      --gold: #b78a3f;
+      --gold-light: #d8b774;
+      --gold-soft: #ead9b8;
+      --paper: #fffdf8;
+      --line: rgba(12, 36, 54, 0.14);
+      --line-soft: rgba(12, 36, 54, 0.08);
+      --font-body: "IBM Plex Sans Arabic", system-ui, sans-serif;
+      --font-display: "Reem Kufi", "IBM Plex Sans Arabic", sans-serif;
+      --font-serif: "Amiri", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      padding: 92px 20px 50px;
+      font-family: var(--font-body);
+      font-size: 10.5pt;
+      line-height: 1.75;
+      color: var(--body);
+      background: #ece5d7;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    h1, h2, h3, p, ul { margin: 0; }
+    ul { padding: 0; list-style: none; }
+    a { color: inherit; text-decoration: none; }
+
+    .toolbar {
+      position: fixed;
+      top: 0;
+      inset-inline: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 24px;
+      background: rgba(7, 31, 51, 0.94);
+      color: #fff;
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.5);
+    }
+
+    .toolbar p {
+      font-size: 9pt;
+      color: rgba(255, 255, 255, 0.62);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      background: transparent;
+      color: #fff;
+      font-family: var(--font-body);
+      font-size: 9pt;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .toolbar a:hover,
+    .toolbar button:hover {
+      border-color: var(--gold-light);
+      color: var(--gold-light);
+    }
+
+    .toolbar button.primary {
+      border-color: var(--gold);
+      background: var(--gold);
+      color: #0a1f2f;
+      font-weight: 600;
+    }
+
+    .toolbar button.primary:hover {
+      background: var(--gold-light);
+      color: #0a1f2f;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 14mm 14mm 10mm;
+      background: var(--paper);
+      box-shadow: 0 30px 80px -30px rgba(12, 36, 54, 0.45);
+      overflow: hidden;
+    }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      inset-inline: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--navy), var(--gold), var(--navy));
+    }
+
+    /* ---------- Header ---------- */
+    .cv-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .identity {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .identity img {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #fff;
+      padding: 2px;
+      box-shadow: 0 0 0 1px var(--line);
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 8pt;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+    }
+
+    .identity h1 {
+      margin: 2px 0 1px;
+      font-family: var(--font-display);
+      font-size: 25pt;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+
+    .identity p {
+      font-size: 10pt;
+      color: var(--muted);
+    }
+
+    .header-contact {
+      display: grid;
+      gap: 4px;
+      padding-top: 6px;
+      font-size: 8.5pt;
+      color: var(--muted);
+      text-align: end;
+    }
+
+    .header-contact li {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .header-contact svg {
+      width: 13px;
+      height: 13px;
+      color: var(--gold);
+    }
+
+    /* ---------- Layout ---------- */
+    .cv-grid {
+      display: grid;
+      grid-template-columns: 57mm 1fr;
+      gap: 8mm;
+      padding-top: 14px;
+    }
+
+    .sidebar {
+      padding-inline-end: 6mm;
+      border-inline-end: 1px solid var(--line);
+    }
+
+    .main {
+      min-width: 0;
+    }
+
+    section + section {
+      margin-top: 13px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 7px;
+      font-family: var(--font-display);
+      font-size: 11.5pt;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .section-title::before {
+      content: "";
+      width: 16px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    .sidebar .section-title {
+      font-size: 10.5pt;
+    }
+
+    /* ---------- Summary ---------- */
+    .summary {
+      font-size: 9.6pt;
+      line-height: 1.9;
+      color: var(--body);
+    }
+
+    /* ---------- Education ---------- */
+    .edu-item + .edu-item {
+      margin-top: 10px;
+    }
+
+    .edu-item h3 {
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .edu-meta {
+      font-size: 8.6pt;
+      font-weight: 500;
+      color: var(--gold);
+    }
+
+    .edu-item p {
+      margin-top: 2px;
+      font-size: 9pt;
+      color: var(--muted);
+    }
+
+    .coursework {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 5px;
+    }
+
+    .coursework span {
+      padding: 2px 7px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #f8f3e9;
+      font-size: 7.8pt;
+      color: var(--body);
+    }
+
+    /* ---------- Projects ---------- */
+    .project {
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .project:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .project + .project {
+      margin-top: 8px;
+    }
+
+    .project-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .project-head h3 {
+      font-size: 10.2pt;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .project-head span {
+      flex: none;
+      font-size: 7.6pt;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .project p {
+      margin-top: 1px;
+      font-size: 8.9pt;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    .project ul {
+      margin-top: 3px;
+      display: grid;
+      gap: 1px;
+    }
+
+    .project li {
+      position: relative;
+      padding-inline-start: 10px;
+      font-size: 8.7pt;
+      line-height: 1.65;
+      color: var(--body);
+    }
+
+    .project li::before {
+      content: "";
+      position: absolute;
+      top: 0.62em;
+      inset-inline-start: 0;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* ---------- Sidebar blocks ---------- */
+    .contact-list {
+      display: grid;
+      gap: 5px;
+      font-size: 8.4pt;
+    }
+
+    .contact-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      color: var(--muted);
+      word-break: break-word;
+    }
+
+    .contact-list svg {
+      width: 13px;
+      height: 13px;
+      margin-top: 0.25em;
+      flex: none;
+      color: var(--gold);
+    }
+
+    .skill + .skill {
+      margin-top: 7px;
+    }
+
+    .skill-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 8.4pt;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .skill-head span:last-child {
+      color: var(--gold);
+      font-size: 7.6pt;
+    }
+
+    .bar {
+      height: 4px;
+      margin-top: 3px;
+      border-radius: 999px;
+      background: #e8dfcf;
+      overflow: hidden;
+    }
+
+    .bar i {
+      display: block;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .tags span {
+      padding: 2px 7px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #f8f3e9;
+      font-size: 7.8pt;
+      color: var(--body);
+    }
+
+    .language {
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 4px 0;
+      border-bottom: 1px solid var(--line-soft);
+      font-size: 8.6pt;
+    }
+
+    .language:last-child {
+      border-bottom: 0;
+    }
+
+    .language span:last-child {
+      color: var(--muted);
+      font-size: 8pt;
+    }
+
+    .quote-box {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border: 1px solid var(--gold-soft);
+      border-radius: 8px;
+      background: #fbf6ec;
+      text-align: center;
+    }
+
+    .quote-box p {
+      font-family: var(--font-serif);
+      font-size: 13pt;
+      color: var(--ink);
+    }
+
+    .quote-box cite {
+      display: block;
+      margin-top: 1px;
+      font-family: var(--font-body);
+      font-size: 7.5pt;
+      font-style: normal;
+      color: var(--muted);
+    }
+
+    /* ---------- Footer ---------- */
+    .cv-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 14px;
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+      font-size: 7.6pt;
+      color: var(--muted);
+    }
+
+    .cv-footer strong {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* ---------- Screen only ---------- */
+    @media screen and (max-width: 900px) {
+      body {
+        padding: 86px 0 0;
+        background: var(--paper);
+      }
+
+      .toolbar {
+        padding: 10px 12px;
+      }
+
+      .toolbar p {
+        display: none;
+      }
+
+      .toolbar-actions {
+        margin-inline-start: auto;
+      }
+
+      .toolbar a,
+      .toolbar button {
+        padding: 8px 12px;
+        font-size: 8pt;
+      }
+
+      .page {
+        width: 100%;
+        min-height: 0;
+        padding: 22px 18px 28px;
+        box-shadow: none;
+      }
+
+      .cv-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        padding-inline-end: 0;
+        padding-bottom: 14px;
+        border-inline-end: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .header-contact {
+        display: none;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      body {
+        padding: 0;
+        background: #fff;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
+      .page {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+        padding: 12mm 13mm 9mm;
+        box-shadow: none;
+      }
+
+      a {
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <p>نسخة قابلة للطباعة — احفظها بصيغة PDF من نافذة الطباعة.</p>
+    <div class="toolbar-actions">
+      <a href="index.html">← العودة للموقع</a>
+      <button type="button" class="primary" onclick="window.print()">طباعة / حفظ PDF</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <header class="cv-header">
+      <div class="identity">
+        <img src="assets/images/university-logo-disc.png" alt="شعار جامعة البصرة" width="64" height="64">
+        <div>
+          <span class="kicker">السيرة الذاتية</span>
+          <h1>محمد جاسم محمد</h1>
+          <p>طالب أمن سيبراني · جامعة البصرة</p>
+        </div>
+      </div>
+
+      <ul class="header-contact">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          contact@mohammedjasim.me
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          البصرة، العراق
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          جامعة البصرة
+        </li>
+      </ul>
+    </header>
+
+    <div class="cv-grid">
+      <aside class="sidebar">
+        <section>
+          <h2 class="section-title">التواصل</h2>
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <span>contact@mohammedjasim.me</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <span>البصرة، العراق</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <span>كلية علوم الحاسوب وتكنولوجيا المعلومات</span>
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="section-title">المهارات</h2>
+
+          <div class="skill">
+            <div class="skill-head"><span>أمن الشبكات</span><span>85%</span></div>
+            <div class="bar"><i style="width:85%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>أنظمة Linux</span><span>82%</span></div>
+            <div class="bar"><i style="width:82%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Python</span><span>78%</span></div>
+            <div class="bar"><i style="width:78%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>التشفير</span><span>74%</span></div>
+            <div class="bar"><i style="width:74%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>اختبار الاختراق</span><span>70%</span></div>
+            <div class="bar"><i style="width:70%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>الاستجابة للحوادث</span><span>66%</span></div>
+            <div class="bar"><i style="width:66%"></i></div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">الأدوات</h2>
+          <div class="tags">
+            <span>Kali Linux</span>
+            <span>Wireshark</span>
+            <span>Nmap</span>
+            <span>Burp Suite</span>
+            <span>Splunk</span>
+            <span>Python</span>
+            <span>Git</span>
+            <span>Docker</span>
+            <span>VirtualBox</span>
+            <span>OWASP ZAP</span>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">اللغات</h2>
+          <div class="language"><span>العربية</span><span>اللغة الأم</span></div>
+          <div class="language"><span>الإنجليزية</span><span>جيد — تقني</span></div>
+        </section>
+
+        <div class="quote-box">
+          <p>قيمة كل امرئ ما يُحسِن</p>
+          <cite>— الإمام علي بن أبي طالب (ع)</cite>
+        </div>
+      </aside>
+
+      <div class="main">
+        <section>
+          <h2 class="section-title">نبذة</h2>
+          <p class="summary">
+            طالب أمن سيبراني في جامعة البصرة، مهتم بأمن الشبكات والتشفير واختبار الاختراق الأخلاقي.
+            أتعلم عبر المختبرات العملية، وأبني مشاريع توعوية عربية تُبسّط المفاهيم الأمنية وتحمي المستخدم.
+            أركّز على حماية البيانات والخصوصية، وأؤمن أن الوعي هو خط الدفاع الأول.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="section-title">التعليم</h2>
+          <div class="edu-item">
+            <h3>بكالوريوس الأمن السيبراني</h3>
+            <span class="edu-meta">جامعة البصرة · كلية علوم الحاسوب وتكنولوجيا المعلومات — قيد الدراسة</span>
+            <p>مسار أكاديمي يجمع بين أساسيات الحوسبة، أمن الشبكات، التشفير، وإدارة المخاطر، مع تطبيقات عملية في المختبرات.</p>
+            <div class="coursework">
+              <span>أمن الشبكات</span>
+              <span>التشفير</span>
+              <span>إدارة المخاطر</span>
+              <span>التحقيق الجنائي الرقمي</span>
+              <span>أمن التطبيقات</span>
+              <span>أخلاقيات الأمن</span>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">المشاريع</h2>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>تطبيق التوعية بالأمن السيبراني</h3>
+              <span>Flutter · مكتمل</span>
+            </div>
+            <p>تطبيق عربي/إنجليزي يعمل دون إنترنت، يحوّل مفاهيم الأمن إلى دروس وتحديات وسيناريوهات تفاعلية.</p>
+            <ul>
+              <li>6 دروس، تحدٍّ من 100 سؤال، و200 مقطع فيديو عربي مضمّن.</li>
+              <li>تخزين محلي كامل باستخدام Hive، دون حسابات أو خادم.</li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>مختبر الشبكات الافتراضي</h3>
+              <span>Linux · قيد التطوير</span>
+            </div>
+            <p>بيئة معزولة لبناء الشبكات، تحليل الحزم، وفحص المنافذ وتوثيق النتائج.</p>
+            <ul>
+              <li>إعداد شبكة داخلية باستخدام VirtualBox وأجهزة Linux.</li>
+              <li>تحليل حركة المرور باستخدام Wireshark وNmap.</li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>فاحص الروابط المشبوهة</h3>
+              <span>Python · قيد التطوير</span>
+            </div>
+            <p>أداة توعوية تعرض مؤشرات الخطر في الروابط محلياً، دون إرسال بيانات المستخدم إلى أي خادم.</p>
+          </article>
+        </section>
+
+        <section>
+          <h2 class="section-title">خطة التعلم</h2>
+          <div class="edu-item">
+            <h3>الأساسيات ← التخصص ← التطبيق ← الاحتراف</h3>
+            <p>
+              بناء أساس في TCP/IP وLinux والبرمجة، ثم التخصص في أمن الشبكات والتشفير،
+              يليه التدريب في مختبر منزلي وتحديات CTF، وأخيراً الاستعداد لشهادات مهنية
+              وتدريب في مركز عمليات أمنية.
+            </p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer class="cv-footer">
+      <span>محمد جاسم محمد · <strong>الأمن السيبراني</strong></span>
+      <span>جامعة البصرة · البصرة، العراق · 2026</span>
+    </footer>
+  </main>
+
+</body>
+</html>
